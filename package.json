@@ -1,0 +1,19 @@
+{
+  "name": "api-testing-practice",
+  "version": "1.0.0",
+  "description": "![Cypress](https://img.shields.io/badge/Cypress-API_Testing-green) ![QA](https://img.shields.io/badge/QA-Automation-blue) ![REST API](https://img.shields.io/badge/REST-API-orange)",
+  "main": "cypress.config.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^15.15.0"
+  }
+}
